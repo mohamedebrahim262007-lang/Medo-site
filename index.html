@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تكريم الأستاذ إبراهيم محمد محمود الطحان | البريد المصري</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #091326;
+      --bg-card: #10203d;
+      --bg-soft: #14284a;
+      --gold: #d4af37;
+      --gold-light: #f0d27a;
+      --text-main: #f5f7fb;
+      --text-muted: #b9c6db;
+      --border: rgba(212, 175, 55, 0.28);
+      --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Cairo", Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #16305c 0%, var(--bg-dark) 48%, #060d1b 100%);
+      color: var(--text-main);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 19, 38, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: var(--gold-light);
+      font-size: 1.05rem;
+    }
+
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: "Amiri", serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.08);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 56px;
+      text-align: center;
+      position: relative;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(212, 175, 55, 0.09);
+      color: var(--gold-light);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: "Amiri", serif;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      color: #fff;
+      line-height: 1.3;
+      margin-bottom: 14px;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero .subtitle {
+      font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero .desc {
+      max-width: 720px;
+      margin: 0 auto 30px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 26px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      border: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #b99322);
+      color: #0b1426;
+      box-shadow: 0 10px 24px rgba(212, 175, 55, 0.25);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+    }
+
+    /* Sections */
+    section {
+      padding: 48px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-title h2 {
+      font-family: "Amiri", serif;
+      font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* Profile Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(16, 32, 61, 0.95), rgba(10, 21, 41, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .card .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      color: #fff;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Tribute Certificate */
+    .certificate {
+      background: linear-gradient(145deg, #102140, #0b162c);
+      border: 2px solid var(--gold);
+      border-radius: 22px;
+      padding: 42px 34px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+
+    .certificate::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed rgba(212, 175, 55, 0.45);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+
+    .certificate .seal {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .certificate h3 {
+      font-family: "Amiri", serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--gold-light);
+      margin-bottom: 18px;
+    }
+
+    .certificate p {
+      max-width: 780px;
+      margin: 0 auto 16px;
+      font-size: 1.08rem;
+      color: #e8eef8;
+      position: relative;
+      z-index: 1;
+    }
+
+    .signature {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: inline-block;
+      min-width: 240px;
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    /* Guestbook */
+    .guestbook-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .guestbook-layout {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+      .certificate {
+        padding: 30px 20px;
+      }
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(6, 13, 27, 0.7);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.96rem;
+      outline: none;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .messages-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .msg-item {
+      background: rgba(20, 40, 74, 0.75);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .msg-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .msg-author {
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .msg-date {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .msg-body {
+      color: #edf2fb;
+      font-size: 0.96rem;
+    }
+
+    .status-note {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #8be28b;
+      min-height: 22px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      border-top: 1px solid var(--border);
+      padding: 26px 0 36px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge">ط</div>
+        <span>تكريم الأستاذ إبراهيم الطحان</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#profile">البطاقة التعريفية</a>
+        <a href="#values">قيم العمل</a>
+        <a href="#thanks">رسالة الشكر</a>
+        <a href="#guestbook">سجل التقدير</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="pill">صفحة تقدير وتكريم رسمية • محافظة الدقهلية</div>
+        <h1>الأستاذ إبراهيم محمد محمود الطحان</h1>
+        <p class="subtitle">مدير إدارة الجودة الشاملة بالبريد المصري — محافظة الدقهلية</p>
+        <p class="desc">
+          صفحة مخصصة لتقديم أسمى آيات الشكر والتقدير لمسيرة عامرة بالإخلاص، والانضباط، وخدمة الوطن والمواطنين عبر منظومة البريد المصري.
+        </p>
+        <div class="hero-actions">
+          <a href="#thanks" class="btn btn-primary">قراءة رسالة الشكر</a>
+          <a href="#guestbook" class="btn btn-outline">اكتب كلمة تقدير</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Cards -->
+    <section id="profile">
+      <div class="container">
+        <div class="section-title">
+          <h2>البطاقة التعريفية</h2>
+          <p>نموذج مشرف للقيادة الإدارية والعمل الوطني المخلص</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon">🏛️</div>
+            <h3>المسمى الوظيفي</h3>
+            <p>مدير إدارة الجودة الشاملة بالبريد المصري، مسؤول عن الارتقاء بمستوى الخدمات وتطبيق معايير الكفاءة والانضباط.</p>
+          </div>
+          <div class="card">
+            <div class="icon">📍</div>
+            <h3>نطاق الخدمة</h3>
+            <p>محافظة الدقهلية — خدمة المواطنين وتيسير الإجراءات وتطوير الأداء المؤسسي بروح المسؤولية.</p>
+          </div>
+          <div class="card">
+            <div class="icon">⭐</div>
+            <h3>الأثر والبصمة</h3>
+            <p>عمل دؤوب يجمع بين الدقة الإدارية، حسن التعامل مع الجمهور، والحرص الدائم على صورة البريد المصري المشرفة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section id="values">
+      <div class="container">
+        <div class="section-title">
+          <h2>ركائز العطاء والتميز</h2>
+          <p>القيم التي ميزت مسيرة الأستاذ إبراهيم محمد محمود الطحان في عمله</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon">🎯</div>
+            <h3>الجودة والإتقان</h3>
+            <p>الالتزام التام بأعلى معايير الجودة الشاملة لضمان خدمة تليق بالمواطن المصري في كل تعامل.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🤝</div>
+            <h3>الأمانة والمسؤولية</h3>
+            <p>القدوة الحسنة في الأداء المهني والشفافية، مما يعكس ثقة المؤسسة والزملاء والمتعاملين.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🇪🇬</div>
+            <h3>خدمة الوطن</h3>
+            <p>جهود مستمرة تسهم في دعم مؤسسات الدولة وتطوير الخدمات العامة لخدمة أبناء الدقهلية ومصر كلها.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thanks Certificate -->
+    <section id="thanks">
+      <div class="container">
+        <div class="certificate">
+          <div class="seal">🏅</div>
+          <h3>رسالة شكر وتقدير</h3>
+          <p>
+            يتقدم الجميع بخالص الشكر وعظيم الامتنان إلى الأستاذ الفاضل
+            <strong>إبراهيم محمد محمود الطحان</strong>، مدير إدارة الجودة الشاملة بالبريد المصري بمحافظة الدقهلية،
+            تقديراً لما قدمه من جهود مخلصة وعطاء مستمر في خدمة الوطن والمواطنين.
+          </p>
+          <p>
+            لقد كان مثالاً يُحتذى به في الإخلاص في العمل، والالتزام بمعايير الجودة والكفاءة، والعمل بروح الفريق الواحد
+            للارتقاء بمستوى الخدمات البريدية وتسهيل مصالح الناس بكل أمانة وتفانٍ.
+          </p>
+          <p>
+            نسأل الله أن يجزيه خير الجزاء على كل ما قدمه لبلده، وأن يبارك في صحته وعمره ومسيرته،
+            وأن يديمه قدوةً طيبةً ونموذجاً مشرفاً لكل من حوله.
+          </p>
+          <div class="signature">مع خالص التقدير والاحترام</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guestbook -->
+    <section id="guestbook">
+      <div class="container">
+        <div class="section-title">
+          <h2>سجل كلمات الشكر والتقدير</h2>
+          <p>يمكنك إضافة كلمة شكر أو تهنئة تظهر مباشرة في الصفحة</p>
+        </div>
+
+        <div class="guestbook-layout">
+          <form class="card" id="tributeForm">
+            <div class="form-group">
+              <label for="senderName">الاسم</label>
+              <input type="text" id="senderName" placeholder="اكتب اسمك هنا" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMsg">رسالة الشكر</label>
+              <textarea id="senderMsg" placeholder="اكتب كلمة شكر وتقدير..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال كلمة التقدير</button>
+            <div class="status-note" id="statusNote"></div>
+          </form>
+
+          <div class="messages-list" id="messagesList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      صفحة تكريم وتقدير للأستاذ <strong>إبراهيم محمد محمود الطحان</strong> • البريد المصري — محافظة الدقهلية
+    </div>
+  </footer>
+
+  <script>
+    const defaultMessages = [
+      {
+        name: "أسرة العمل والزملاء",
+        date: "رسالة تقدير",
+        text: "كل الشكر والتقدير لحضرتك على قيادتك الحكيمة وحرصك الدائم على الجودة والانضباط، ربنا يوفقك ويديم عليك الصحة والعافية."
+      },
+      {
+        name: "أحد أبناء الدقهلية",
+        date: "شكر وامتنان",
+        text: "شكراً لكل ما تقدمه لخدمة المواطنين وللبريد المصري، نموذج مشرف للأمانة والإخلاص في العمل."
+      }
+    ];
+
+    const storageKey = "eltahan_tribute_messages_v1";
+
+    function loadMessages() {
+      try {
+        const saved = localStorage.getItem(storageKey);
+        return saved ? JSON.parse(saved) : defaultMessages;
+      } catch (e) {
+        return defaultMessages;
+      }
+    }
+
+    function saveMessages(list) {
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(list));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, function (m) {
+        return {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#039;"
+        }[m];
+      });
+    }
+
+    function renderMessages() {
+      const container = document.getElementById("messagesList");
+      const messages = loadMessages();
+      container.innerHTML = messages
+        .map(
+          (item) => `
+          <div class="msg-item">
+            <div class="msg-header">
+              <span class="msg-author">${escapeHtml(item.name)}</span>
+              <span class="msg-date">${escapeHtml(item.date)}</span>
+            </div>
+            <div class="msg-body">${escapeHtml(item.text)}</div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    document.getElementById("tributeForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nameInput = document.getElementById("senderName");
+      const msgInput = document.getElementById("senderMsg");
+      const status = document.getElementById("statusNote");
+
+      const name = nameInput.value.trim();
+      const text = msgInput.value.trim();
+      if (!name || !text) return;
+
+      const messages = loadMessages();
+      const today = new Date().toLocaleDateString("ar-EG", {
+        year: "numeric",
+        month: "long",
+        day: "numeric"
+      });
+
+      messages.unshift({ name, text, date: today });
+      saveMessages(messages);
+      renderMessages();
+
+      nameInput.value = "";
+      msgInput.value = "";
+      status.textContent = "تمت إضافة كلمة الشكر بنجاح.";
+      setTimeout(() => {
+        status.textContent = "";
+      }, 3000);
+    });
+
+    renderMessages();
+  </script>
+</body>
+</html>
